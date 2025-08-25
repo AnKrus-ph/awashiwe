@@ -1,0 +1,10 @@
+[
+  {
+    "id": "article1",
+    "title": "Welcome to An-Krus",
+    "date": "2025-08-25",
+    "summary": "Our first publication release!",
+    "content": "<p>This is the full article content.</p>",
+    "image": "example.jpg"
+  }
+]
